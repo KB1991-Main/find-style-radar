@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T03:12:14.404Z",
+  "updatedAt": "2026-12-03T07:56:13.872Z",
   "brands": [
     "Acne Studios",
     "J.Lindeberg",
@@ -7,106 +7,232 @@
   ],
   "items": [
     {
-      "id": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:11577886161503655266,productid:6780822945015077534,headlineOfferDocid:14027354905676867045,imageDocid:16233421613891888585,gpcid:13738055736299501798,mid:576462556069658431,pvt:a&hl=sv&gl=se&udm=28",
+      "id": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:930161855445410296,productid:5008999395889891486,headlineOfferDocid:11525520526694933616,imageDocid:8515604446860589547,gpcid:5491713933240930253,mid:576462885355288613,pvt:a&hl=sv&gl=se&udm=28",
       "brand": "J.Lindeberg",
       "retailer": "Zalando",
-      "name": "J.Lindeberg Bobbi Crinkle Shorts Herr",
-      "price": 600,
-      "original": 1200,
-      "discount": 50,
-      "url": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:11577886161503655266,productid:6780822945015077534,headlineOfferDocid:14027354905676867045,imageDocid:16233421613891888585,gpcid:13738055736299501798,mid:576462556069658431,pvt:a&hl=sv&gl=se&udm=28",
-      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRhgBHwqdIVe3iIXX9vuhcYNvBxJKdv7PBPTQTt0S0znLaLX07SnfSIv7haTy-qCmBzqJHZOPsi-KTxgcCSt6tnf75yY0UvYHq2drH_LdVaUarghvIqlv_l8g",
-      "checkedAt": "2026-12-02T03:11:31.703Z",
-      "lowestObserved": 600,
-      "firstObserved": "2026-12-02T03:12:14.404Z"
+      "name": "Peach Tights Softelle Tights Dam",
+      "price": 194,
+      "original": 649,
+      "discount": 70,
+      "url": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:930161855445410296,productid:5008999395889891486,headlineOfferDocid:11525520526694933616,imageDocid:8515604446860589547,gpcid:5491713933240930253,mid:576462885355288613,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTIsHC_iOAFhzgm-7lzifPqWesEvyrg2znUWPDNEL9aYgXYPEGCd5m3eTLuqrh-7lacTqH-R37KlRX4GbrI5FxvDtTyYaqrk84Wt1nLS4UiDSpJ-kjN92NH",
+      "checkedAt": "2026-12-03T07:56:00.875Z",
+      "lowestObserved": 194,
+      "firstObserved": "2026-12-03T07:56:13.872Z"
     },
     {
-      "id": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:13691058172470580533,productid:2435935236461465062,headlineOfferDocid:6659063612258179728,imageDocid:14058814817540818437,rds:PC_5169623113946272129|PROD_PC_5169623113946272129,gpcid:5169623113946272129,mid:576462893754374685,pvt:a&hl=sv&gl=se&udm=28",
-      "brand": "J.Lindeberg",
-      "retailer": "Zalando",
-      "name": "J.Lindeberg Keaton Quarter Zip Mid Layer Herr",
-      "price": 700,
-      "original": 1400,
-      "discount": 50,
-      "url": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:13691058172470580533,productid:2435935236461465062,headlineOfferDocid:6659063612258179728,imageDocid:14058814817540818437,rds:PC_5169623113946272129|PROD_PC_5169623113946272129,gpcid:5169623113946272129,mid:576462893754374685,pvt:a&hl=sv&gl=se&udm=28",
-      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQTek_I3U0i0YkCscFLahubQaRn1zXM7fZGnVWUOcPZz2gtZi-t8MaJn-l5Pt0qGFIGm3fLzQPMDrVj1C5m8wETegyEJbRL5oilg0Aqmk5V_YEEksr7ZwEpCmw",
-      "checkedAt": "2026-12-02T03:11:31.703Z",
-      "lowestObserved": 700,
-      "firstObserved": "2026-11-29T15:44:19.631Z"
+      "id": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Boozt&prds=catalogid:12771236946813421132,productid:13685462997075110986,headlineOfferDocid:16396228968501939710,imageDocid:15059450599494717262,gpcid:17160913379471507650,mid:576462764001839399,pvt:a&hl=sv&gl=se&udm=28",
+      "brand": "Samsøe Samsøe",
+      "retailer": "Boozt",
+      "name": "Samsøe Samsøe Raven Blazer",
+      "price": 1080,
+      "original": 3600,
+      "discount": 70,
+      "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Boozt&prds=catalogid:12771236946813421132,productid:13685462997075110986,headlineOfferDocid:16396228968501939710,imageDocid:15059450599494717262,gpcid:17160913379471507650,mid:576462764001839399,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSiNL5PsK03f1gt0qfzG8Ic-ciUxrNrgNwGLG5bKRHxk06bz0MAcg1mWuNw1EWfpHMczP3GxakvdPAZTYUkvwGd7gSme3Il3ZK7DDDUy6QP5lM6JyOiv1e_",
+      "checkedAt": "2026-12-03T07:56:13.871Z",
+      "lowestObserved": 1080,
+      "firstObserved": "2026-12-03T07:56:13.872Z"
     },
     {
-      "id": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:10736627853724261910,productid:17575504700721471542,headlineOfferDocid:12088220019940129665,imageDocid:726772533803263173,gpcid:12489187878426361113,mid:576462896377559151,pvt:a&hl=sv&gl=se&udm=28",
+      "id": "https://www.google.com/search?ibp=oshop&q=Acne Studios herr rea Boozt&prds=catalogid:2495167829967131280,productid:15897438271694623203,headlineOfferDocid:11915030625079499231,imageDocid:175974850068111328,rds:PC_14564648480066178729|PROD_PC_14564648480066178729,gpcid:14564648480066178729,mid:576462777664945306,pvt:a&hl=sv&gl=se&udm=28",
+      "brand": "Acne Studios",
+      "retailer": "Boozt",
+      "name": "Hell Bunny Rockabilly Halvlång klänning Kai Knee Dress",
+      "price": 389,
+      "original": 1029,
+      "discount": 62,
+      "url": "https://www.google.com/search?ibp=oshop&q=Acne Studios herr rea Boozt&prds=catalogid:2495167829967131280,productid:15897438271694623203,headlineOfferDocid:11915030625079499231,imageDocid:175974850068111328,rds:PC_14564648480066178729|PROD_PC_14564648480066178729,gpcid:14564648480066178729,mid:576462777664945306,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRPBFCM4_oOCs1gX8ExCMxgDhgyaCiAgfkGrT5NYYJjOysFCS-IZFX8XaNyNJ-f1FZO5DdkzZpaAKjThSxfX219MNWSqvwqRmFGpbD9Z0wrf906VUnfDjnM",
+      "checkedAt": "2026-12-03T07:55:59.216Z",
+      "lowestObserved": 389,
+      "firstObserved": "2026-12-03T07:56:13.872Z"
+    },
+    {
+      "id": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:1343182127187999774,productid:660785817594742960,headlineOfferDocid:7482382118553278828,imageDocid:8884112979823852121,rds:PC_1804095057946839055|PROD_PC_1804095057946839055,gpcid:7731173361575962854,pvt:a&hl=sv&gl=se&udm=28",
       "brand": "J.Lindeberg",
       "retailer": "Zalando",
-      "name": "Herr J.Lindeberg Dennis T-shirt",
-      "price": 519,
+      "name": "Gasp Mesh Pants Black/Grey Herr",
+      "price": 400,
       "original": 799,
-      "discount": 35,
-      "url": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:10736627853724261910,productid:17575504700721471542,headlineOfferDocid:12088220019940129665,imageDocid:726772533803263173,gpcid:12489187878426361113,mid:576462896377559151,pvt:a&hl=sv&gl=se&udm=28",
-      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTmyYha8eFr6UJFTGDcGW0vgLISOjmHf6yY1DqMAbbK4E83XWYIAgR6Zd5WhTkomZ9EYE5vSY4UYoT55_f2TZWRTtKkVViZh_wno3_rgPErCj1LHLD8FpSgbA",
-      "checkedAt": "2026-12-02T03:11:31.703Z",
-      "lowestObserved": 519,
-      "firstObserved": "2026-12-02T03:12:14.404Z"
+      "discount": 50,
+      "url": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:1343182127187999774,productid:660785817594742960,headlineOfferDocid:7482382118553278828,imageDocid:8884112979823852121,rds:PC_1804095057946839055|PROD_PC_1804095057946839055,gpcid:7731173361575962854,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQyfzJuPCSaRBiRUqeWw5XKZE8YKbtHGIs18-GlL1HMRKRLh6eZDReT8JIouHXU7jRmX3Ifdt38U7dIbXzGsFjTx4xYIh73BgMUWLzI-s6MXwsYIq51dKqyFg",
+      "checkedAt": "2026-12-03T07:56:00.875Z",
+      "lowestObserved": 400,
+      "firstObserved": "2026-12-03T07:56:13.872Z"
     },
     {
-      "id": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:14811867885932855164,productid:11240399002116868689,headlineOfferDocid:3600464473350118322,imageDocid:15098743492547866926,gpcid:6610473607092229906,mid:576462836231359930,pvt:a&hl=sv&gl=se&udm=28",
+      "id": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:13369851457991374187,productid:9192720439179070113,headlineOfferDocid:15542421304377914108,imageDocid:8159398113562648835,rds:PC_13026255527277019447|PROD_PC_13026255527277019447,gpcid:13026255527277019447,mid:576462882662363783,pvt:a&hl=sv&gl=se&udm=28",
       "brand": "J.Lindeberg",
       "retailer": "Zalando",
-      "name": "J.Lindeberg Karl Merino Hoodie Herr",
-      "price": 1537,
-      "original": 2195,
+      "name": "Gorilla Wear Herr Performance Tee",
+      "price": 160,
+      "original": 229,
       "discount": 30,
-      "url": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:14811867885932855164,productid:11240399002116868689,headlineOfferDocid:3600464473350118322,imageDocid:15098743492547866926,gpcid:6610473607092229906,mid:576462836231359930,pvt:a&hl=sv&gl=se&udm=28",
-      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTRArnduLIl2RN8X9B1QoM9SXTnD26hNy3uSL98sInAR41vRqOy_GDKuerUSGMm0h01HjRYXNNk1DeVf7w3Mnxj3-lA2zbc8tCq6qgfPl4aFG4NIDS3gwKE",
-      "checkedAt": "2026-12-02T03:11:31.704Z",
-      "lowestObserved": 1427,
-      "firstObserved": "2026-11-29T15:44:19.631Z"
+      "url": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:13369851457991374187,productid:9192720439179070113,headlineOfferDocid:15542421304377914108,imageDocid:8159398113562648835,rds:PC_13026255527277019447|PROD_PC_13026255527277019447,gpcid:13026255527277019447,mid:576462882662363783,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTyFNLx8QYasiFgUgddAvFF-PCmgroyq4XLqcyr2KbP0sEOR26KPmSZVpcEAsgl4jF4Bj-glddTy5GsUMPl7zU82H855wMVovJT66MF6KxwtfN8ggrXEFs2",
+      "checkedAt": "2026-12-03T07:56:00.875Z",
+      "lowestObserved": 160,
+      "firstObserved": "2026-12-03T07:56:13.872Z"
+    },
+    {
+      "id": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:2057511114954436173,productid:6307999144010054231,headlineOfferDocid:3996072301201397539,imageDocid:3358695111048832154,rds:PC_6278982669777078743|PROD_PC_6278982669777078743,gpcid:6278982669777078743,mid:576462460886335378,pvt:a&hl=sv&gl=se&udm=28",
+      "brand": "J.Lindeberg",
+      "retailer": "Zalando",
+      "name": "Star Wear Star Mesh T-shirt Herr",
+      "price": 209,
+      "original": 299,
+      "discount": 30,
+      "url": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:2057511114954436173,productid:6307999144010054231,headlineOfferDocid:3996072301201397539,imageDocid:3358695111048832154,rds:PC_6278982669777078743|PROD_PC_6278982669777078743,gpcid:6278982669777078743,mid:576462460886335378,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQrg18G6qPX5lW60-eUOvBpnelZaYMlMt6-FtriV5WYUCF9qmkAiteKKQBLGCQjM4WrIWKfbM5nnZ1iY9yOnyjQ7_2MdkLALULFyeUb-FOgvt4RMgBbjCbC",
+      "checkedAt": "2026-12-03T07:56:00.875Z",
+      "lowestObserved": 209,
+      "firstObserved": "2026-12-03T07:56:13.872Z"
+    },
+    {
+      "id": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:2807104054222247152,productid:10747095468888334472,headlineOfferDocid:6172096762058719258,imageDocid:16906649268901849385,rds:PC_7271896663766363965|PROD_PC_7271896663766363965,gpcid:7271896663766363965,mid:576462916466368748,pvt:a&hl=sv&gl=se&udm=28",
+      "brand": "J.Lindeberg",
+      "retailer": "Zalando",
+      "name": "Star Wear Sweatpants Grå Herr",
+      "price": 335,
+      "original": 479,
+      "discount": 30,
+      "url": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:2807104054222247152,productid:10747095468888334472,headlineOfferDocid:6172096762058719258,imageDocid:16906649268901849385,rds:PC_7271896663766363965|PROD_PC_7271896663766363965,gpcid:7271896663766363965,mid:576462916466368748,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSFuEL5EFoF98uRyIa8Bhr5ExrBTLNkMeUnpGV0GoVuUcxKEr6_SadjnhX1URf-Eum5tdLX51TUsmjKsXIIdt0bCPRoukJooaYoJQmD2WhgP5qKmoS1qpwF",
+      "checkedAt": "2026-12-03T07:56:00.875Z",
+      "lowestObserved": 335,
+      "firstObserved": "2026-12-03T07:56:13.872Z"
+    },
+    {
+      "id": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Boozt&prds=catalogid:10307290199576015059,productid:17258555409725470940,headlineOfferDocid:714887267863780629,imageDocid:8791193673256716082,gpcid:14159755231128531058,mid:576462896374849929,pvt:a&hl=sv&gl=se&udm=28",
+      "brand": "J.Lindeberg",
+      "retailer": "Boozt",
+      "name": "J Lindeberg Maclean Zip Herr Hood",
+      "price": 1189.3,
+      "original": 1699,
+      "discount": 30,
+      "url": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Boozt&prds=catalogid:10307290199576015059,productid:17258555409725470940,headlineOfferDocid:714887267863780629,imageDocid:8791193673256716082,gpcid:14159755231128531058,mid:576462896374849929,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSz58TJAJFfl5xkSG0XbR9dtdbKph4d40TUs6c2zO-QZWrPS--MLP_tZ9tihaV1YBrfcUz7BQ0R9SN8RHIVcMW4ScD5n2Rgok24IjRDknz4tenxJWvt9YcS",
+      "checkedAt": "2026-12-03T07:56:08.428Z",
+      "lowestObserved": 1189.3,
+      "firstObserved": "2026-12-03T07:56:13.872Z"
+    },
+    {
+      "id": "https://www.google.com/search?ibp=oshop&q=Acne Studios herr rea Boozt&prds=catalogid:5195772453098205479,productid:6268471455823486467,headlineOfferDocid:2748448115268450310,imageDocid:6207576549065024463,rds:PC_3339756236672429777|PROD_PC_3339756236672429777,gpcid:13449026418040186827,mid:576462914675351614,pvt:a&hl=sv&gl=se&udm=28",
+      "brand": "Acne Studios",
+      "retailer": "Boozt",
+      "name": "Lyle & Scott Oxford Shirt Herr",
+      "price": 594.99,
+      "original": 838,
+      "discount": 29,
+      "url": "https://www.google.com/search?ibp=oshop&q=Acne Studios herr rea Boozt&prds=catalogid:5195772453098205479,productid:6268471455823486467,headlineOfferDocid:2748448115268450310,imageDocid:6207576549065024463,rds:PC_3339756236672429777|PROD_PC_3339756236672429777,gpcid:13449026418040186827,mid:576462914675351614,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTTCf4k4y_GoAMTjmvB6TvRLEW0yeobQaElhxlTqTPMlAvbkpaKkfbkCWS4jbbW3Hn6rS0IGGynpZAgQA2ctO44Iwx9YXyW_1Q6yu9zAX6CsjgBuxV-quc6",
+      "checkedAt": "2026-12-03T07:55:59.216Z",
+      "lowestObserved": 594.99,
+      "firstObserved": "2026-12-03T07:56:13.872Z"
+    },
+    {
+      "id": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:11721272792117127836,productid:12202388301527379035,headlineOfferDocid:13483004724830264523,imageDocid:1995853598455797180,rds:PC_14492668813018390783|PROD_PC_14492668813018390783,gpcid:14492668813018390783,mid:576462671807701401,pvt:a&hl=sv&gl=se&udm=28",
+      "brand": "J.Lindeberg",
+      "retailer": "Zalando",
+      "name": "Better Bodies High Waist Leggings",
+      "price": 712,
+      "original": 949,
+      "discount": 25,
+      "url": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:11721272792117127836,productid:12202388301527379035,headlineOfferDocid:13483004724830264523,imageDocid:1995853598455797180,rds:PC_14492668813018390783|PROD_PC_14492668813018390783,gpcid:14492668813018390783,mid:576462671807701401,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRcfHlXVybp_lZ-wR4Gmy8TawQ0ukmsdD4WwQO_BvC-Tcq6wOEH6I3kZ2ceSWp1xpVoBIqiqUsTL65NxQP4ADLt-FkdFAs4hNoL9auCDxOJTzQHiYj5ebaCIg",
+      "checkedAt": "2026-12-03T07:56:00.875Z",
+      "lowestObserved": 712,
+      "firstObserved": "2026-12-03T07:56:13.872Z"
+    },
+    {
+      "id": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Boozt&prds=catalogid:4627674589458810165,productid:16951510437715781945,headlineOfferDocid:15311940860961950484,imageDocid:525871778759040057,gpcid:8879913780197871462,mid:576462896420732130,pvt:a&hl=sv&gl=se&udm=28",
+      "brand": "J.Lindeberg",
+      "retailer": "Boozt",
+      "name": "J.Lindeberg Johnny Softshell Jacket Herr",
+      "price": 1440,
+      "original": 1799,
+      "discount": 20,
+      "url": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Boozt&prds=catalogid:4627674589458810165,productid:16951510437715781945,headlineOfferDocid:15311940860961950484,imageDocid:525871778759040057,gpcid:8879913780197871462,mid:576462896420732130,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTEbZW-Sw7jIbp80UkBJw30ASmL1hIrDe_PK_LAF9Tl1bTWnlLHn3Mdvd7yUyl86-YDhA27OXk2gCfy885Xa7QAHanmw_6tdC88QU0FovjIp0DIKWPOB623",
+      "checkedAt": "2026-12-03T07:56:08.428Z",
+      "lowestObserved": 1440,
+      "firstObserved": "2026-12-03T07:56:13.872Z"
     }
   ],
   "history": {
-    "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:13691058172470580533,productid:2435935236461465062,headlineOfferDocid:6659063612258179728,imageDocid:14058814817540818437,rds:PC_5169623113946272129|PROD_PC_5169623113946272129,gpcid:5169623113946272129,mid:576462893754374685,pvt:a&hl=sv&gl=se&udm=28": [
+    "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:930161855445410296,productid:5008999395889891486,headlineOfferDocid:11525520526694933616,imageDocid:8515604446860589547,gpcid:5491713933240930253,mid:576462885355288613,pvt:a&hl=sv&gl=se&udm=28": [
       {
-        "price": 980,
-        "at": "2026-11-29T15:44:19.631Z"
-      },
-      {
-        "price": 700,
-        "at": "2026-12-02T03:12:14.404Z"
+        "price": 194,
+        "at": "2026-12-03T07:56:13.872Z"
       }
     ],
-    "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:14811867885932855164,productid:11240399002116868689,headlineOfferDocid:3600464473350118322,imageDocid:15098743492547866926,gpcid:6610473607092229906,mid:576462836231359930,pvt:a&hl=sv&gl=se&udm=28": [
+    "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Boozt&prds=catalogid:12771236946813421132,productid:13685462997075110986,headlineOfferDocid:16396228968501939710,imageDocid:15059450599494717262,gpcid:17160913379471507650,mid:576462764001839399,pvt:a&hl=sv&gl=se&udm=28": [
       {
-        "price": 1646,
-        "at": "2026-11-29T15:44:19.631Z"
-      },
-      {
-        "price": 1427,
-        "at": "2026-11-30T19:33:41.074Z"
-      },
-      {
-        "price": 1537,
-        "at": "2026-12-02T03:12:14.404Z"
+        "price": 1080,
+        "at": "2026-12-03T07:56:13.872Z"
       }
     ],
-    "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:11577886161503655266,productid:6780822945015077534,headlineOfferDocid:14027354905676867045,imageDocid:16233421613891888585,gpcid:13738055736299501798,mid:576462556069658431,pvt:a&hl=sv&gl=se&udm=28": [
+    "https://www.google.com/search?ibp=oshop&q=Acne Studios herr rea Boozt&prds=catalogid:2495167829967131280,productid:15897438271694623203,headlineOfferDocid:11915030625079499231,imageDocid:175974850068111328,rds:PC_14564648480066178729|PROD_PC_14564648480066178729,gpcid:14564648480066178729,mid:576462777664945306,pvt:a&hl=sv&gl=se&udm=28": [
       {
-        "price": 600,
-        "at": "2026-12-02T03:12:14.404Z"
+        "price": 389,
+        "at": "2026-12-03T07:56:13.872Z"
       }
     ],
-    "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:10736627853724261910,productid:17575504700721471542,headlineOfferDocid:12088220019940129665,imageDocid:726772533803263173,gpcid:12489187878426361113,mid:576462896377559151,pvt:a&hl=sv&gl=se&udm=28": [
+    "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:1343182127187999774,productid:660785817594742960,headlineOfferDocid:7482382118553278828,imageDocid:8884112979823852121,rds:PC_1804095057946839055|PROD_PC_1804095057946839055,gpcid:7731173361575962854,pvt:a&hl=sv&gl=se&udm=28": [
       {
-        "price": 519,
-        "at": "2026-12-02T03:12:14.404Z"
+        "price": 400,
+        "at": "2026-12-03T07:56:13.872Z"
+      }
+    ],
+    "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:13369851457991374187,productid:9192720439179070113,headlineOfferDocid:15542421304377914108,imageDocid:8159398113562648835,rds:PC_13026255527277019447|PROD_PC_13026255527277019447,gpcid:13026255527277019447,mid:576462882662363783,pvt:a&hl=sv&gl=se&udm=28": [
+      {
+        "price": 160,
+        "at": "2026-12-03T07:56:13.872Z"
+      }
+    ],
+    "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:2057511114954436173,productid:6307999144010054231,headlineOfferDocid:3996072301201397539,imageDocid:3358695111048832154,rds:PC_6278982669777078743|PROD_PC_6278982669777078743,gpcid:6278982669777078743,mid:576462460886335378,pvt:a&hl=sv&gl=se&udm=28": [
+      {
+        "price": 209,
+        "at": "2026-12-03T07:56:13.872Z"
+      }
+    ],
+    "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:2807104054222247152,productid:10747095468888334472,headlineOfferDocid:6172096762058719258,imageDocid:16906649268901849385,rds:PC_7271896663766363965|PROD_PC_7271896663766363965,gpcid:7271896663766363965,mid:576462916466368748,pvt:a&hl=sv&gl=se&udm=28": [
+      {
+        "price": 335,
+        "at": "2026-12-03T07:56:13.872Z"
+      }
+    ],
+    "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Boozt&prds=catalogid:10307290199576015059,productid:17258555409725470940,headlineOfferDocid:714887267863780629,imageDocid:8791193673256716082,gpcid:14159755231128531058,mid:576462896374849929,pvt:a&hl=sv&gl=se&udm=28": [
+      {
+        "price": 1189.3,
+        "at": "2026-12-03T07:56:13.872Z"
+      }
+    ],
+    "https://www.google.com/search?ibp=oshop&q=Acne Studios herr rea Boozt&prds=catalogid:5195772453098205479,productid:6268471455823486467,headlineOfferDocid:2748448115268450310,imageDocid:6207576549065024463,rds:PC_3339756236672429777|PROD_PC_3339756236672429777,gpcid:13449026418040186827,mid:576462914675351614,pvt:a&hl=sv&gl=se&udm=28": [
+      {
+        "price": 594.99,
+        "at": "2026-12-03T07:56:13.872Z"
+      }
+    ],
+    "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Zalando&prds=catalogid:11721272792117127836,productid:12202388301527379035,headlineOfferDocid:13483004724830264523,imageDocid:1995853598455797180,rds:PC_14492668813018390783|PROD_PC_14492668813018390783,gpcid:14492668813018390783,mid:576462671807701401,pvt:a&hl=sv&gl=se&udm=28": [
+      {
+        "price": 712,
+        "at": "2026-12-03T07:56:13.872Z"
+      }
+    ],
+    "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Boozt&prds=catalogid:4627674589458810165,productid:16951510437715781945,headlineOfferDocid:15311940860961950484,imageDocid:525871778759040057,gpcid:8879913780197871462,mid:576462896420732130,pvt:a&hl=sv&gl=se&udm=28": [
+      {
+        "price": 1440,
+        "at": "2026-12-03T07:56:13.872Z"
       }
     ]
   },
   "searchesAttempted": 6,
-  "searchesFailed": 3,
+  "searchesFailed": 1,
   "errors": [
-    "Acne Studios / Boozt: The operation was aborted due to timeout",
-    "J.Lindeberg / Boozt: The operation was aborted due to timeout",
-    "Samsøe Samsøe / Zalando: The operation was aborted due to timeout"
+    "Acne Studios / Zalando: Google hasn't returned any results for this query."
   ],
   "coverageAudit": {
     "referenceSource": "https://www.boozt.com/se/sv/samsoe-and-samsoe/men/klader-for-man/vaeskor",
