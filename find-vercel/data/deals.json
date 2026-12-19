@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-18T13:06:51.023Z",
+  "updatedAt": "2026-12-19T12:36:32.305Z",
   "brands": [
     "Acne Studios",
     "J.Lindeberg",
     "Samsøe Samsøe"
   ],
   "items": [
+    {
+      "id": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:11356586552403976147,productid:2486534292188595810,headlineOfferDocid:3662455907371481925,imageDocid:1310029948656861258,gpcid:12752643841515445725,pvt:a&hl=sv&gl=se&udm=28",
+      "brand": "Samsøe Samsøe",
+      "retailer": "Zalando",
+      "name": "Samsøe Samsøe V NECK Stickad tröja Herr",
+      "price": 798,
+      "original": 1595,
+      "discount": 50,
+      "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:11356586552403976147,productid:2486534292188595810,headlineOfferDocid:3662455907371481925,imageDocid:1310029948656861258,gpcid:12752643841515445725,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSHOcCWbuPhBNLPjsHtxoXCM0GdaWpCx4KwezKl4ttcEIqbKmVOZlij5867NluCGVRWXnXggr53NAAB9jUJhyURzqLRjozLsZCuRNzwKQb3VXJuCVc1pwEopw",
+      "checkedAt": "2026-12-19T12:36:31.321Z",
+      "lowestObserved": 798,
+      "firstObserved": "2026-12-19T12:36:32.305Z"
+    },
     {
       "id": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:6310688148589679758,productid:8966886309878197564,headlineOfferDocid:893285538459545465,imageDocid:15831519640010432951,gpcid:4814550504446201594,mid:576462538232963684,pvt:a&hl=sv&gl=se&udm=28",
       "brand": "Samsøe Samsøe",
@@ -16,23 +30,9 @@
       "discount": 50,
       "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:6310688148589679758,productid:8966886309878197564,headlineOfferDocid:893285538459545465,imageDocid:15831519640010432951,gpcid:4814550504446201594,mid:576462538232963684,pvt:a&hl=sv&gl=se&udm=28",
       "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTZnEJzqo2W_SPHEOQDEw8TgRgsuMeB-cOccbCd5obS5rfLw3RoWl22y5izN6UPPYsrykrpTTX1N5i2HakC-QKPzGnB_3zX9hlGK9ne7lQ9VliwKZFAyJXR7Q",
-      "checkedAt": "2026-12-18T13:06:49.883Z",
+      "checkedAt": "2026-12-19T12:36:31.321Z",
       "lowestObserved": 698,
       "firstObserved": "2026-12-09T21:27:07.056Z"
-    },
-    {
-      "id": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:11356586552403976147,productid:2486534292188595810,headlineOfferDocid:3662455907371481925,imageDocid:1310029948656861258,gpcid:12752643841515445725,mid:576462919225628340,pvt:a&hl=sv&gl=se&udm=28",
-      "brand": "Samsøe Samsøe",
-      "retailer": "Zalando",
-      "name": "Samsøe Samsøe V NECK Stickad tröja Herr",
-      "price": 798,
-      "original": 1595,
-      "discount": 50,
-      "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:11356586552403976147,productid:2486534292188595810,headlineOfferDocid:3662455907371481925,imageDocid:1310029948656861258,gpcid:12752643841515445725,mid:576462919225628340,pvt:a&hl=sv&gl=se&udm=28",
-      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSHOcCWbuPhBNLPjsHtxoXCM0GdaWpCx4KwezKl4ttcEIqbKmVOZlij5867NluCGVRWXnXggr53NAAB9jUJhyURzqLRjozLsZCuRNzwKQb3VXJuCVc1pwEopw",
-      "checkedAt": "2026-12-18T13:06:49.883Z",
-      "lowestObserved": 798,
-      "firstObserved": "2026-12-18T13:06:51.023Z"
     },
     {
       "id": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:15772160605782524017,productid:850411654842205950,headlineOfferDocid:14167187294778993153,imageDocid:1182402584790445334,gpcid:752292611222646984,mid:576462889936329641,pvt:a&hl=sv&gl=se&udm=28",
@@ -44,23 +44,23 @@
       "discount": 50,
       "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:15772160605782524017,productid:850411654842205950,headlineOfferDocid:14167187294778993153,imageDocid:1182402584790445334,gpcid:752292611222646984,mid:576462889936329641,pvt:a&hl=sv&gl=se&udm=28",
       "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSDAyS0lj3zC1egjr91RMV66jcqPy9BTX81iTSJyPFSWLq3iS2kLoaEM0cnOxhc5oKqQD1GRiEVGS3tpa2mmCUnplcc6-j7VqElrfOf6OQGloQlHTFUsljF",
-      "checkedAt": "2026-12-18T13:06:49.883Z",
+      "checkedAt": "2026-12-19T12:36:31.321Z",
       "lowestObserved": 648,
       "firstObserved": "2026-12-16T17:26:18.795Z"
     },
     {
-      "id": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Boozt&prds=catalogid:5068684144826262273,productid:334896381602451897,headlineOfferDocid:1725600357558878262,imageDocid:3556645893427493382,rds:PC_6773105528660316567|PROD_PC_6773105528660316567,gpcid:6773105528660316567,mid:576462892994355952,pvt:a&hl=sv&gl=se&udm=28",
-      "brand": "Samsøe Samsøe",
+      "id": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Boozt&prds=catalogid:6665110456258608987,productid:12258402366464198663,headlineOfferDocid:7431837948797911251,imageDocid:12826048117747211159,rds:PC_18320165726823261144|PROD_PC_18320165726823261144,gpcid:18320165726823261144,mid:576462878420720199,pvt:a&hl=sv&gl=se&udm=28",
+      "brand": "J.Lindeberg",
       "retailer": "Zalando",
-      "name": "Samsøe Samsøe Sapally Z Shirt Jacket Herr 14163",
-      "price": 1548,
-      "original": 3095,
-      "discount": 50,
-      "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Boozt&prds=catalogid:5068684144826262273,productid:334896381602451897,headlineOfferDocid:1725600357558878262,imageDocid:3556645893427493382,rds:PC_6773105528660316567|PROD_PC_6773105528660316567,gpcid:6773105528660316567,mid:576462892994355952,pvt:a&hl=sv&gl=se&udm=28",
-      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRcCA75iLRbxgdMxhLQlFwJs4SmDxNDL3zXf6MRE_CpVYp_XrTj9QTe3MwuhNqwyU93ilrQYE-ybNTTD-RA2azwKzAEgTtwNzHmx1Ugfvrmaxzep_faAbsd",
-      "checkedAt": "2026-12-18T13:06:51.023Z",
-      "lowestObserved": 1548,
-      "firstObserved": "2026-12-17T13:33:33.502Z"
+      "name": "J Lindeberg 30Y Devyn Golf Pant Herr",
+      "price": 1102,
+      "original": 1695,
+      "discount": 35,
+      "url": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Boozt&prds=catalogid:6665110456258608987,productid:12258402366464198663,headlineOfferDocid:7431837948797911251,imageDocid:12826048117747211159,rds:PC_18320165726823261144|PROD_PC_18320165726823261144,gpcid:18320165726823261144,mid:576462878420720199,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRq0lRt8KqtyX7-_jPsMnkVxcDzsr6ZVCdEC8UCO_UIbznOXySbMgmebNpDlxqHxZiVrbAUwjngsh5xc0Wm_G_z5XoyAcXF46E7KNn4oJRPG0o9xN67lShPog",
+      "checkedAt": "2026-12-19T12:36:20.129Z",
+      "lowestObserved": 1102,
+      "firstObserved": "2026-12-19T12:36:32.305Z"
     },
     {
       "id": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:18045594844975716137,productid:8121850066530694349,headlineOfferDocid:16924282552152655143,imageDocid:11432886702377832749,gpcid:15556582473192270356,mid:576462917241927274,pvt:a&hl=sv&gl=se&udm=28",
@@ -72,7 +72,7 @@
       "discount": 35,
       "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:18045594844975716137,productid:8121850066530694349,headlineOfferDocid:16924282552152655143,imageDocid:11432886702377832749,gpcid:15556582473192270356,mid:576462917241927274,pvt:a&hl=sv&gl=se&udm=28",
       "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSacpcDfcqi76en6rSNPd2zPbcsqZrTpcsq4u65A6Xv74G7nNMluhK99-cPV2x2AhePufw92T2mM0mUFHDwp83eUssZo1JGBAFE7xO6fjtCQBNZoIeifaTS8Q",
-      "checkedAt": "2026-12-18T13:06:49.883Z",
+      "checkedAt": "2026-12-19T12:36:31.321Z",
       "lowestObserved": 1037,
       "firstObserved": "2026-12-09T21:27:07.056Z"
     },
@@ -86,23 +86,79 @@
       "discount": 35,
       "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:13347226001739022302,productid:1951037776342710943,headlineOfferDocid:312196147276809763,imageDocid:13398076373175284301,gpcid:10525308903846334396,mid:576462557571157437,pvt:a&hl=sv&gl=se&udm=28",
       "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS1hU9E8W6HLI29sOMpi15tEjYrTmFTgyVoqtT16JGNxMb1jj6LkHVLtaezUuDpL45gVV4dinXXIaoJ8_IhB9tk1GRC5H8IcsghO6YcEu6YFM9r6IQ7l1F9LA",
-      "checkedAt": "2026-12-18T13:06:49.883Z",
+      "checkedAt": "2026-12-19T12:36:31.321Z",
       "lowestObserved": 712,
       "firstObserved": "2026-12-16T02:29:48.495Z"
     },
     {
-      "id": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:1715145912671524168,productid:2294530192295429519,headlineOfferDocid:1388609616956429694,imageDocid:9584493067950308323,gpcid:16648561021284431049,mid:576462893590911317,pvt:a&hl=sv&gl=se&udm=28",
+      "id": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:1020025140500080495,productid:13096966098821515970,headlineOfferDocid:4030861505502219970,imageDocid:17207990225613953255,gpcid:5242492504741012913,mid:576462914766518942,pvt:a&hl=sv&gl=se&udm=28",
       "brand": "Samsøe Samsøe",
       "retailer": "Zalando",
-      "name": "Samsøe Samsøe Safirmo Loafers Slipins Herr",
-      "price": 2027,
-      "original": 2895,
+      "name": "Samsøe Samsøe Skjorta Herr",
+      "price": 907,
+      "original": 1395,
+      "discount": 35,
+      "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:1020025140500080495,productid:13096966098821515970,headlineOfferDocid:4030861505502219970,imageDocid:17207990225613953255,gpcid:5242492504741012913,mid:576462914766518942,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTjaXRtSp_Bo-S27K4lWwpyljmiuOv_z613FHB2IzHp3KxuzD4-_EihA2qxWfbHOuMCH770y-yz-_Cv0ffnLdtJJkfD7JznBWWUAIt-2R0AuUnnVEW9GeW6",
+      "checkedAt": "2026-12-19T12:36:31.321Z",
+      "lowestObserved": 907,
+      "firstObserved": "2026-12-19T12:36:32.305Z"
+    },
+    {
+      "id": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Boozt&prds=catalogid:6429382563731997261,productid:4944862742049384270,headlineOfferDocid:14960005952550264288,imageDocid:10291064291554588481,gpcid:8067495627664423390,mid:576462913635153863,pvt:a&hl=sv&gl=se&udm=28",
+      "brand": "J.Lindeberg",
+      "retailer": "Zalando",
+      "name": "Men J.Lindeberg Creek Block Down Jacket",
+      "price": 4200,
+      "original": 6000,
       "discount": 30,
-      "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:1715145912671524168,productid:2294530192295429519,headlineOfferDocid:1388609616956429694,imageDocid:9584493067950308323,gpcid:16648561021284431049,mid:576462893590911317,pvt:a&hl=sv&gl=se&udm=28",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSamfXdqqT77Oy4cLC_subGClF6ObhnVkBOTynB1s4VuDzks1yrlqWUGtU4Bp2h7QK4gKFzkPpRBynzBfXHlkk-pqnY7NSu9WTz22B5nktxe3ZrRwVJa81W",
-      "checkedAt": "2026-12-18T13:06:49.883Z",
-      "lowestObserved": 1592,
-      "firstObserved": "2026-12-17T13:33:33.502Z"
+      "url": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Boozt&prds=catalogid:6429382563731997261,productid:4944862742049384270,headlineOfferDocid:14960005952550264288,imageDocid:10291064291554588481,gpcid:8067495627664423390,mid:576462913635153863,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQrhEAS1ntjFH6TxLzsD76RZw-u4gG2eMibsdWZDmkcP-aEgVhTvUsgyGUqbqZWXcDchdTtKI2QLC5p-rxBi8AQs7fVJu36nqkfMz4SANYm11rgl-B-NKhyxQs",
+      "checkedAt": "2026-12-19T12:36:20.129Z",
+      "lowestObserved": 4200,
+      "firstObserved": "2026-12-19T12:36:32.305Z"
+    },
+    {
+      "id": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Boozt&prds=catalogid:10878776983412094398,productid:14173972658900087305,headlineOfferDocid:6672906492253808512,imageDocid:10481255214554299348,rds:PC_8879913780197871462|PROD_PC_8879913780197871462,gpcid:8879913780197871462,mid:576462896420732130,pvt:a&hl=sv&gl=se&udm=28",
+      "brand": "J.Lindeberg",
+      "retailer": "Zalando",
+      "name": "J.Lindeberg Johnny Softshell Jacket Herr",
+      "price": 1680,
+      "original": 2400,
+      "discount": 30,
+      "url": "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Boozt&prds=catalogid:10878776983412094398,productid:14173972658900087305,headlineOfferDocid:6672906492253808512,imageDocid:10481255214554299348,rds:PC_8879913780197871462|PROD_PC_8879913780197871462,gpcid:8879913780197871462,mid:576462896420732130,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRAbEQJmbxxpvTgKm5FyRTxuTaQUt1PlhzkuEwmqmTz5vaHj45e2X11h7CiYPbbEkMPVPfN210vDtFW4xWe-owVTXXUeEpOTrwxOydpngA8N7Mce9vVw6k-YJs",
+      "checkedAt": "2026-12-19T12:36:20.129Z",
+      "lowestObserved": 1680,
+      "firstObserved": "2026-12-19T12:36:32.305Z"
+    },
+    {
+      "id": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:4566172011127203596,productid:14789606260745180448,headlineOfferDocid:12645306143329017704,imageDocid:4386053640720729063,gpcid:12602446755246798759,mid:576462897671408041,pvt:a&hl=sv&gl=se&udm=28",
+      "brand": "Samsøe Samsøe",
+      "retailer": "Zalando",
+      "name": "Samsøe Samsøe Saoscar Shirt Skjorta multicoloured Herr",
+      "price": 977,
+      "original": 1395,
+      "discount": 30,
+      "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:4566172011127203596,productid:14789606260745180448,headlineOfferDocid:12645306143329017704,imageDocid:4386053640720729063,gpcid:12602446755246798759,mid:576462897671408041,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQgprG0uZjuzS28oykTSW-0sz8VtGgfNRkYSlcaHn2uHqRXfKK5OmkZ9a4Yyhfv559a4j7f1o_jRC3SROnJ8nbl4EbUDFPR2G68e2Jc1uABLVkR2BWwVuzI",
+      "checkedAt": "2026-12-19T12:36:31.321Z",
+      "lowestObserved": 977,
+      "firstObserved": "2026-12-19T12:36:32.305Z"
+    },
+    {
+      "id": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:9665656593182270723,productid:9518895384118361228,headlineOfferDocid:469323289324111206,imageDocid:9819146151393835606,gpcid:13578770183726785500,mid:576462557576048752,pvt:a&hl=sv&gl=se&udm=28",
+      "brand": "Samsøe Samsøe",
+      "retailer": "Zalando",
+      "name": "Samsøe Samsøe Jason Tshirt med print Herr",
+      "price": 664,
+      "original": 949,
+      "discount": 30,
+      "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:9665656593182270723,productid:9518895384118361228,headlineOfferDocid:469323289324111206,imageDocid:9819146151393835606,gpcid:13578770183726785500,mid:576462557576048752,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR_nTynvE_2FbJstH0OcpGJI6sZtBVnOBv9-JUAVu_EiHPfnEVowRRSwnJf3fbz217TNgcPHckQybGpYhkosMkCYm4qhzxdBQzGiZ4gF4xr16mJ97aFBEi0mg",
+      "checkedAt": "2026-12-19T12:36:31.321Z",
+      "lowestObserved": 664,
+      "firstObserved": "2026-12-19T12:36:32.305Z"
     },
     {
       "id": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:8028852246254624945,productid:18310205741367572611,headlineOfferDocid:16166701790264276564,imageDocid:15805929828023546702,gpcid:6500131705152812781,mid:576462864714596493,pvt:a&hl=sv&gl=se&udm=28",
@@ -114,9 +170,23 @@
       "discount": 28,
       "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:8028852246254624945,productid:18310205741367572611,headlineOfferDocid:16166701790264276564,imageDocid:15805929828023546702,gpcid:6500131705152812781,mid:576462864714596493,pvt:a&hl=sv&gl=se&udm=28",
       "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRNqCPJAOH03dG4wUU7FftBYDejszUwzl_uYiDP_XgPxw43aEa_OOE2vFpClyUQYGGk2HxCjJrDWuvDUvK2dJnwp58D_wDbQ6UWRbVIXQS5YUWKrdsE6RxXMA",
-      "checkedAt": "2026-12-18T13:06:49.883Z",
+      "checkedAt": "2026-12-19T12:36:31.321Z",
       "lowestObserved": 1167,
       "firstObserved": "2026-12-17T13:33:33.502Z"
+    },
+    {
+      "id": "https://www.google.com/search?ibp=oshop&q=Acne Studios herr rea Zalando&prds=catalogid:11104064010513900790,productid:13119677770368824158,headlineOfferDocid:10719040359682461910,imageDocid:6126941483141415948,gpcid:10795250828330139070,mid:576462901788633953,pvt:a&hl=sv&gl=se&udm=28",
+      "brand": "Acne Studios",
+      "retailer": "Zalando",
+      "name": "Copenhagen Studios CPH741M Sneakers Herr",
+      "price": 1721,
+      "original": 2295,
+      "discount": 25,
+      "url": "https://www.google.com/search?ibp=oshop&q=Acne Studios herr rea Zalando&prds=catalogid:11104064010513900790,productid:13119677770368824158,headlineOfferDocid:10719040359682461910,imageDocid:6126941483141415948,gpcid:10795250828330139070,mid:576462901788633953,pvt:a&hl=sv&gl=se&udm=28",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSh99hFhM-Jy_O0I7QZ5EzvNo3uo1bPETz9s8k3_ytlj_uTgUNiQLOJ-r_fDJJ9FyMuaklTWkQ_pjgDbBG6EdGxhd2SKiWyCRGrtLuXgxU3rqMwPooD9liY29E",
+      "checkedAt": "2026-12-19T12:35:58.674Z",
+      "lowestObserved": 1721,
+      "firstObserved": "2026-12-19T12:36:32.305Z"
     },
     {
       "id": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:13601048554823543980,productid:3537059473236883934,headlineOfferDocid:8126597486777148394,imageDocid:4419117747720570773,gpcid:2053825610401973390,mid:576462912538416595,pvt:a&hl=sv&gl=se&udm=28",
@@ -128,37 +198,9 @@
       "discount": 25,
       "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:13601048554823543980,productid:3537059473236883934,headlineOfferDocid:8126597486777148394,imageDocid:4419117747720570773,gpcid:2053825610401973390,mid:576462912538416595,pvt:a&hl=sv&gl=se&udm=28",
       "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSMlN6Xey0xMtzDCG8KXA7Ip7aGw0KhNpDcGWPjqo-1Kv8o-u2QUbAUFygWtNzbjOLhPHD6H18zuYM5LpMWdo33DcSN0-ujYBfzzWJEOZtaVvvS3BeL4Pp0",
-      "checkedAt": "2026-12-18T13:06:49.883Z",
+      "checkedAt": "2026-12-19T12:36:31.321Z",
       "lowestObserved": 4571,
       "firstObserved": "2026-12-11T23:46:35.629Z"
-    },
-    {
-      "id": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:5140857791495345417,productid:10259495662375709601,headlineOfferDocid:2742680684936128391,imageDocid:944078031383969184,gpcid:16799647205295699940,mid:576462917829958769,pvt:a&hl=sv&gl=se&udm=28",
-      "brand": "Samsøe Samsøe",
-      "retailer": "Zalando",
-      "name": "Samsøe Samsøe Sapilou Sneakers Herr Sneakers",
-      "price": 1796,
-      "original": 2395,
-      "discount": 25,
-      "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:5140857791495345417,productid:10259495662375709601,headlineOfferDocid:2742680684936128391,imageDocid:944078031383969184,gpcid:16799647205295699940,mid:576462917829958769,pvt:a&hl=sv&gl=se&udm=28",
-      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTNz86lH9xzh3OYJvtK1SQXYpTCN8U9GZYAoc7cX8h0aaEROeDY1zn5G9iTBJG77OtAtEfInN3HNPB-5xzuKMdN_xdB3_Wghw8r0sW_UuJ9xYRR3chSY025Rg",
-      "checkedAt": "2026-12-18T13:06:49.883Z",
-      "lowestObserved": 1796,
-      "firstObserved": "2026-12-11T23:46:35.629Z"
-    },
-    {
-      "id": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:15580721061541849717,productid:12636193786876769996,headlineOfferDocid:1745862162236700817,imageDocid:13865180632616539887,rds:PC_6773105528660316567|PROD_PC_6773105528660316567,gpcid:6773105528660316567,mid:576462892994355952,pvt:a&hl=sv&gl=se&udm=28",
-      "brand": "Samsøe Samsøe",
-      "retailer": "Zalando",
-      "name": "Samsøe Samsøe Sapally Z Shirt Jacket Herr 14163",
-      "price": 2799,
-      "original": 3499,
-      "discount": 20,
-      "url": "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:15580721061541849717,productid:12636193786876769996,headlineOfferDocid:1745862162236700817,imageDocid:13865180632616539887,rds:PC_6773105528660316567|PROD_PC_6773105528660316567,gpcid:6773105528660316567,mid:576462892994355952,pvt:a&hl=sv&gl=se&udm=28",
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRvsrvpm83dwjWtl1v8uMVi0YhmDU2TgmsvDrh0HI_Gj_xOj6THkQypHtQS0fF3FWUFTb823YlEUsaFAUIIG86q8F1xb8LXElPZmJgUcW_9ISYLw96tGbbt",
-      "checkedAt": "2026-12-18T13:06:49.882Z",
-      "lowestObserved": 2799,
-      "firstObserved": "2026-12-18T13:06:51.023Z"
     }
   ],
   "history": {
@@ -184,12 +226,6 @@
         "at": "2026-12-11T23:46:35.629Z"
       }
     ],
-    "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:5140857791495345417,productid:10259495662375709601,headlineOfferDocid:2742680684936128391,imageDocid:944078031383969184,gpcid:16799647205295699940,mid:576462917829958769,pvt:a&hl=sv&gl=se&udm=28": [
-      {
-        "price": 1796,
-        "at": "2026-12-11T23:46:35.629Z"
-      }
-    ],
     "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:13347226001739022302,productid:1951037776342710943,headlineOfferDocid:312196147276809763,imageDocid:13398076373175284301,gpcid:10525308903846334396,mid:576462557571157437,pvt:a&hl=sv&gl=se&udm=28": [
       {
         "price": 712,
@@ -202,46 +238,65 @@
         "at": "2026-12-16T17:26:18.795Z"
       }
     ],
-    "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Boozt&prds=catalogid:5068684144826262273,productid:334896381602451897,headlineOfferDocid:1725600357558878262,imageDocid:3556645893427493382,rds:PC_6773105528660316567|PROD_PC_6773105528660316567,gpcid:6773105528660316567,mid:576462892994355952,pvt:a&hl=sv&gl=se&udm=28": [
-      {
-        "price": 1548,
-        "at": "2026-12-17T13:33:33.502Z"
-      }
-    ],
-    "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:1715145912671524168,productid:2294530192295429519,headlineOfferDocid:1388609616956429694,imageDocid:9584493067950308323,gpcid:16648561021284431049,mid:576462893590911317,pvt:a&hl=sv&gl=se&udm=28": [
-      {
-        "price": 1592,
-        "at": "2026-12-17T13:33:33.502Z"
-      },
-      {
-        "price": 2027,
-        "at": "2026-12-18T13:06:51.023Z"
-      }
-    ],
     "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:8028852246254624945,productid:18310205741367572611,headlineOfferDocid:16166701790264276564,imageDocid:15805929828023546702,gpcid:6500131705152812781,mid:576462864714596493,pvt:a&hl=sv&gl=se&udm=28": [
       {
         "price": 1167,
         "at": "2026-12-17T13:33:33.502Z"
       }
     ],
-    "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:11356586552403976147,productid:2486534292188595810,headlineOfferDocid:3662455907371481925,imageDocid:1310029948656861258,gpcid:12752643841515445725,mid:576462919225628340,pvt:a&hl=sv&gl=se&udm=28": [
+    "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:11356586552403976147,productid:2486534292188595810,headlineOfferDocid:3662455907371481925,imageDocid:1310029948656861258,gpcid:12752643841515445725,pvt:a&hl=sv&gl=se&udm=28": [
       {
         "price": 798,
-        "at": "2026-12-18T13:06:51.023Z"
+        "at": "2026-12-19T12:36:32.305Z"
       }
     ],
-    "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:15580721061541849717,productid:12636193786876769996,headlineOfferDocid:1745862162236700817,imageDocid:13865180632616539887,rds:PC_6773105528660316567|PROD_PC_6773105528660316567,gpcid:6773105528660316567,mid:576462892994355952,pvt:a&hl=sv&gl=se&udm=28": [
+    "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Boozt&prds=catalogid:6665110456258608987,productid:12258402366464198663,headlineOfferDocid:7431837948797911251,imageDocid:12826048117747211159,rds:PC_18320165726823261144|PROD_PC_18320165726823261144,gpcid:18320165726823261144,mid:576462878420720199,pvt:a&hl=sv&gl=se&udm=28": [
       {
-        "price": 2799,
-        "at": "2026-12-18T13:06:51.023Z"
+        "price": 1102,
+        "at": "2026-12-19T12:36:32.305Z"
+      }
+    ],
+    "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:1020025140500080495,productid:13096966098821515970,headlineOfferDocid:4030861505502219970,imageDocid:17207990225613953255,gpcid:5242492504741012913,mid:576462914766518942,pvt:a&hl=sv&gl=se&udm=28": [
+      {
+        "price": 907,
+        "at": "2026-12-19T12:36:32.305Z"
+      }
+    ],
+    "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Boozt&prds=catalogid:6429382563731997261,productid:4944862742049384270,headlineOfferDocid:14960005952550264288,imageDocid:10291064291554588481,gpcid:8067495627664423390,mid:576462913635153863,pvt:a&hl=sv&gl=se&udm=28": [
+      {
+        "price": 4200,
+        "at": "2026-12-19T12:36:32.305Z"
+      }
+    ],
+    "https://www.google.com/search?ibp=oshop&q=J.Lindeberg herr rea Boozt&prds=catalogid:10878776983412094398,productid:14173972658900087305,headlineOfferDocid:6672906492253808512,imageDocid:10481255214554299348,rds:PC_8879913780197871462|PROD_PC_8879913780197871462,gpcid:8879913780197871462,mid:576462896420732130,pvt:a&hl=sv&gl=se&udm=28": [
+      {
+        "price": 1680,
+        "at": "2026-12-19T12:36:32.305Z"
+      }
+    ],
+    "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:4566172011127203596,productid:14789606260745180448,headlineOfferDocid:12645306143329017704,imageDocid:4386053640720729063,gpcid:12602446755246798759,mid:576462897671408041,pvt:a&hl=sv&gl=se&udm=28": [
+      {
+        "price": 977,
+        "at": "2026-12-19T12:36:32.305Z"
+      }
+    ],
+    "https://www.google.com/search?ibp=oshop&q=Samsøe Samsøe herr rea Zalando&prds=catalogid:9665656593182270723,productid:9518895384118361228,headlineOfferDocid:469323289324111206,imageDocid:9819146151393835606,gpcid:13578770183726785500,mid:576462557576048752,pvt:a&hl=sv&gl=se&udm=28": [
+      {
+        "price": 664,
+        "at": "2026-12-19T12:36:32.305Z"
+      }
+    ],
+    "https://www.google.com/search?ibp=oshop&q=Acne Studios herr rea Zalando&prds=catalogid:11104064010513900790,productid:13119677770368824158,headlineOfferDocid:10719040359682461910,imageDocid:6126941483141415948,gpcid:10795250828330139070,mid:576462901788633953,pvt:a&hl=sv&gl=se&udm=28": [
+      {
+        "price": 1721,
+        "at": "2026-12-19T12:36:32.305Z"
       }
     ]
   },
   "searchesAttempted": 6,
-  "searchesFailed": 2,
+  "searchesFailed": 1,
   "errors": [
-    "J.Lindeberg / Zalando: The operation was aborted due to timeout",
-    "J.Lindeberg / Boozt: The operation was aborted due to timeout"
+    "J.Lindeberg / Zalando: The operation was aborted due to timeout"
   ],
   "coverageAudit": {
     "referenceSource": "https://www.boozt.com/se/sv/samsoe-and-samsoe/men/klader-for-man/vaeskor",
